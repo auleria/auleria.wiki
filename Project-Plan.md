@@ -72,9 +72,11 @@ The overworld will be procedurally generated whilst the player is exploring. It 
 ## Technologies
 * [TypeScript](https://www.typescriptlang.org/)
 * [Three.js](https://threejs.org/)
-* [WebRTC](https://webrtc.org/)
 * [Node.js](https://nodejs.org/)
   * [Express](https://expressjs.com/)
   * [EJS](http://www.embeddedjs.com/)
+_We will also make extensive use of fairly new web techonologies such as:_
+* [WebWorkers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API)
+* [WebRTC](https://webrtc.org/)
 
 *Please look forward to it*
