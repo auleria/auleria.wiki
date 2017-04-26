@@ -61,13 +61,13 @@ Spells can be cast through a focus, including but not limited to staves or sword
 Spells can be weaved together, executed one at a time or several at once.
 
 ### Crafting
-Players can craft items, like weapons, gear and tools.
+Players can craft items such as weapons, gear and tools.
 
 ### Dungeons
 Procedurally generated, floor-based dungeons will exist as a challenge to players, with better rewards and more challenging monsters than the outside world.
 
 ### Overworld
-The overworld will be procedurally generated whilst the player is exploring. It will feature different biomes and types of terrain. Enemies and dungeons will become more dangerous as you explore further away from your spawn. You will be able, to harvest plants, cut down trees and mine for minerals. Theese resources will be randomly generated as well.
+The overworld will be procedurally generated whilst the player is exploring. It will feature different biomes and types of terrain. Enemies and dungeons will become more dangerous as you explore further away from your spawn. You will be able to harvest plants, cut down trees and mine for minerals. These resources will be randomly generated as well.
 
 ## Technologies
 * [TypeScript](https://www.typescriptlang.org/)
@@ -75,6 +75,7 @@ The overworld will be procedurally generated whilst the player is exploring. It 
 * [Node.js](https://nodejs.org/)
   * [Express](https://expressjs.com/)
   * [EJS](http://www.embeddedjs.com/)
+
 _We will also make extensive use of fairly new web techonologies such as:_
 * [WebWorkers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API)
 * [WebRTC](https://webrtc.org/)
