@@ -69,6 +69,9 @@ Procedurally generated, floor-based dungeons will exist as a challenge to player
 ### Overworld
 The overworld will be procedurally generated whilst the player is exploring. It will feature different biomes and types of terrain. Enemies and dungeons will become more dangerous as you explore further away from your spawn. You will be able to harvest plants, cut down trees and mine for minerals. These resources will be randomly generated as well.
 
+## Controls
+* We'll start with the third person camera being controlled by the mouse at all times, with the mouse showing only when you're in menus.
+
 ## Technologies
 * [TypeScript](https://www.typescriptlang.org/)
 * [Three.js](https://threejs.org/)
